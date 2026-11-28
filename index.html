@@ -312,7 +312,9 @@
   .books.one{grid-template-columns:1fr;}
   .card.gram .more{text-align:center;}
   .book p a{color:var(--teal-deep);}
-</style>
+</style><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1c2b2a">
+<link rel="apple-touch-icon" href="icon-192.png">
 </head>
 <body>
 
@@ -587,6 +589,10 @@
     setTimeout(()=>{ btn.textContent = 'Envoyer'; btn.disabled = false; }, 3000);
   });
 </script>
-
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
 </body>
 </html>
